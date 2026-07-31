@@ -29,6 +29,15 @@ Current work includes:
 
 ## 💻 Technical Skills
 
+| Robotics             | Programming   |
+| ---------------------|---------------|
+| - Robot Kinematics   | - MATLAB      |
+| - Motion Control     | - Python      |
+| - ROS2               | - C++         |
+| - URDF               |               |
+| - RViz               |               |
+| - Gazebo             |               |
+
 ### Robotics
 - Robot Kinematics
 - Motion Control
