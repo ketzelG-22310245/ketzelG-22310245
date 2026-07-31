@@ -29,48 +29,14 @@ Current work includes:
 
 ## 💻 Technical Skills
 
-| Robotics             | Programming   |
-| ---------------------|---------------|
-| - Robot Kinematics   | - MATLAB      |
-| - Motion Control     | - Python      |
-| - ROS2               | - C++         |
-| - URDF               |               |
-| - RViz               |               |
-| - Gazebo             |               |
-
-### Robotics
-- Robot Kinematics
-- Motion Control
-- ROS2
-- URDF
-- RViz
-- Gazebo
-
-### Programming
-- MATLAB
-- Python
-- C++
-
-### Embedded Systems
-- ESP32
-- Arduino
-- Hardware Integration
-- UDP Communication
-
-### CAD
-- SolidWorks
-- Siemens NX
-- AutoCAD
-
-### Simulation
-- MATLAB
-- Simulink
-- Simscape Multibody
-
-### Development Tools
-- Git
-- Ubuntu Linux
-- Docker
+| Robotics             | Programming   | Embedded Systems        | CAD           | Simulation            | Development Tools  |
+| ---------------------|---------------|-------------------------|---------------|-----------------------|--------------------|
+| - Robot Kinematics   | - MATLAB      | - ESP32                 | - SolidWorks  | - Simulink            | - Git              |
+| - Motion Control     | - Python      | - Arduino               | - Siemens NX  | - Simscape Multibody  | - Ubuntu Linux     |
+| - ROS2               | - C++         | - Hardware Integration  | - AutoCAD     |                       | - Docker           |
+| - URDF               |               | - UDP Communication     |               |                       |                    |
+| - RViz               |               |                         |               |                       |                    |
+| - Gazebo             |               |                         |               |                       |                    |
 
 ---
 
